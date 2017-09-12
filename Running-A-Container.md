@@ -41,3 +41,12 @@ e.g, -p 127.0.0.1:2727:3737
 
 To discover on which port is bound, with container like 
 docker port cassandra 3737
+
+Step 4 - Persisting Data
+
+when we deletes and re-creates a container. we need the data be persisted and reused when we recreate a container.
+
+Containers are designed to be stateless. 
+Binding directories (volumes) is done using the option -v host-dir:container-dir. 
+
+ 
