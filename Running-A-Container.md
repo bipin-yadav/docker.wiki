@@ -33,8 +33,7 @@ Bound containers pot to the host port: like
 
 Problem of running cassandra in the background, with a name of my_cas on port 3737 is using 
 **command docker run -d --name my_cas -p 3737:3737 cassandra:latest**
-
-Protip : 
+ 
 By default, the port on the host is mapped to 0.0.0.0, which means all IP addresses. 
 We can specify a particular IP address when you define the port mapping, 
 e.g, -p 127.0.0.1:2727:3737
@@ -49,4 +48,5 @@ when we deletes and re-creates a container. we need the data be persisted and re
 Containers are designed to be stateless. 
 Binding directories (volumes) is done using the option -v host-dir:container-dir. 
 
- 
+Docker allows you to $PWD -> placeholder for the current directory.
+
