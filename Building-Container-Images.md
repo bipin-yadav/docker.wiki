@@ -40,5 +40,16 @@ Go to current directory and run command as:
 docker build -t my-app:latest .
 
 
+Step 6 - Launching New Image:
 
+To run a container.
+e.g.
+docker run -d -p 80:80 image-id|tag-name
+
+
+Others:
+You can check the container is running using 
+**docker ps**
+List all images:
+**docker images**
 
