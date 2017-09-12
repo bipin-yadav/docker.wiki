@@ -25,12 +25,13 @@ It provides more details about a running container, such as IP address.
 **docker logs <any-name|container-id>** 
 it display messages/logs the container has written to standard error or standard out.
 
+_**Step 4 - Accessing**_
+
 Bound containers pot to the host port: like
  **host-port:container-port**
 
 Problem of running cassandra in the background, with a name of my_cas on port 3737 is using 
 **command docker run -d --name my_cas -p 3737:3737 cassandra:latest**
-
 
 Protip : 
 By default, the port on the host is mapped to 0.0.0.0, which means all IP addresses. 
