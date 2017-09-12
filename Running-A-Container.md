@@ -41,7 +41,7 @@ e.g, -p 127.0.0.1:2727:3737
 To discover on which port is bound, with container like 
 docker port cassandra 3737
 
-Step 4 - Persisting Data
+**Step 4 - Persisting Data**
 
 when we deletes and re-creates a container. we need the data be persisted and reused when we recreate a container.
 
@@ -55,7 +55,7 @@ The complete command to solve the task is docker run -d --name cas -v /opt/docke
 Docker allows you to $PWD -> placeholder for the current directory.
 
 
-Step 5 - Running A Container In The Foreground
+**Step 5 - Running A Container In The Foreground**
 
 -d to execute the container in a detached, background state.
 
