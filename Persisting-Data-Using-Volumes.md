@@ -15,3 +15,4 @@ You can specify read-only permissions on the directory by adding the permissions
 
 docker run -v /docker/redis-data:/data:ro -it ubuntu rm -rf /data
 
+Here rm can't rempove '/data'.
