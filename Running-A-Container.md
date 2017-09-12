@@ -51,5 +51,7 @@ Binding directories (volumes) is done using the option -v host-dir:container-dir
 e.g
 Any data which needs to be saved on the Docker Host, and not inside containers, should be stored in /opt/docker/data/casssandra.
 
+e.g.
+The complete command to solve the task is docker run -d --name cas -v /opt/docker/data/cas:/data cas
 Docker allows you to $PWD -> placeholder for the current directory.
 
