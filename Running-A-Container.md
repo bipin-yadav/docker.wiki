@@ -23,6 +23,6 @@ As this is the first time Jane is using the cassandra image, it will be download
 _**docker ps**_
  lists all running containers,
 
-_**docker inspect <any-name|container-id> **_
+_**docker inspect <any-name|container-id>**_
 It provides more details about a running container, such as IP address.
 
