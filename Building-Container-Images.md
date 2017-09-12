@@ -29,8 +29,7 @@ build command takes in a directory containing the Dockerfile, executes the steps
 
 We can give the image a friendly name by using the -t any-name option.
 e.g.
-# This is your Editor pane. Write the Dockerfile here and 
-# use the command line to execute commands
+Dockerfile example:
 FROM tomcat
 COPY index.html /usr/share/tomcat/app/html/index.html
 EXPOSE 80
