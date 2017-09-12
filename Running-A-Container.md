@@ -16,6 +16,7 @@ If a particular version was required, it could be specified as a tag,
 e.g. docker run -d cassandra:2.2.
 
 **Step 2 - Finding Running Containers**
+
 _**docker ps**_
  lists all running containers,
 
