@@ -10,6 +10,7 @@ docker logs catainer-name|id
 
 
 SysLog:
+
 By default, the Docker logs are outputting using the json-file logger meaning the output stored in a JSON file on the host.
 
 The Syslog log driver will write all the container logs to the central syslog on the host.
