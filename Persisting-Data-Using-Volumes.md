@@ -11,3 +11,7 @@ e.g.
 
 docker run  -v /docker/redis-data:/backup ubuntu
 
+You can specify read-only permissions on the directory by adding the permissions :ro to the mount.
+
+docker run -v /docker/redis-data:/data:ro -it ubuntu rm -rf /data
+
