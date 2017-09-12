@@ -48,8 +48,7 @@ when we deletes and re-creates a container. we need the data be persisted and re
 Containers are designed to be stateless. 
 Binding directories (volumes) is done using the option -v host-dir:container-dir. 
 
-e.g
-Any data which needs to be saved on the Docker Host, and not inside containers, should be stored in /opt/docker/data/casssandra.
+Any data which needs to be saved on the Docker Host, and not inside containers, should be stored in like /opt/docker/data/casssandra.
 
 e.g.
 The complete command to solve the task is docker run -d --name cas -v /opt/docker/data/cas:/data cas
@@ -58,3 +57,8 @@ Docker allows you to $PWD -> placeholder for the current directory.
 
 Step 5 - Running A Container In The Foreground
 
+-d to execute the container in a detached, background state.
+
+If wanted to interact with the container (access a bash shell) you can use options **-it.**
+
+**docker run -it cassandra bash**
