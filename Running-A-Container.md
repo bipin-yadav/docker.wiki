@@ -36,3 +36,6 @@ Protip :
 By default, the port on the host is mapped to 0.0.0.0, which means all IP addresses. 
 We can specify a particular IP address when you define the port mapping, 
 e.g, -p 127.0.0.1:2727:3737
+
+To discover on which port is bound, with container like 
+docker port cassandra 3737
