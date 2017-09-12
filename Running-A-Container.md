@@ -26,4 +26,4 @@ It provides more details about a running container, such as IP address.
 it display messages/logs the container has written to standard error or standard out.
 
 Bound containers pot to the host port: like
- "<host-port>:<container-port>" 
+ host-port:container-port
