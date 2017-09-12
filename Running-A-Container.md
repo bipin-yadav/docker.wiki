@@ -25,7 +25,7 @@ It provides more details about a running container, such as IP address.
 **docker logs <any-name|container-id>** 
 it display messages/logs the container has written to standard error or standard out.
 
-_**Step 4 - Accessing**_
+__**Step 3 - Accessing**__
 
 Bound containers pot to the host port: like
  **host-port:container-port**
