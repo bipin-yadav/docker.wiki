@@ -27,3 +27,6 @@ it display messages/logs the container has written to standard error or standard
 
 Bound containers pot to the host port: like
  **host-port:container-port**
+
+Problem of running cassandra in the background, with a name of my_cas on port 3737 is using 
+**command docker run -d --name my_cas -p 3737:3737 cassandra:latest**
