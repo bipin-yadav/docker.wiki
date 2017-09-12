@@ -6,6 +6,7 @@ Dockerfile's are simple text files with a command on each line.
 To define a base command we use the command **FROM **image-name:tag
 
 Step 2 - Running Commands:
+
 With the base image defined, we need to run various commands to configure our image. There are many commands to help with this, the main commands two are **COPY **and **RUN**.
 
 RUN <command> allows you to execute any command as you would at a command prompt
