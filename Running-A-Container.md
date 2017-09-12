@@ -48,5 +48,8 @@ when we deletes and re-creates a container. we need the data be persisted and re
 Containers are designed to be stateless. 
 Binding directories (volumes) is done using the option -v host-dir:container-dir. 
 
+e.g
+Any data which needs to be saved on the Docker Host, and not inside containers, should be stored in /opt/docker/data/casssandra.
+
 Docker allows you to $PWD -> placeholder for the current directory.
 
