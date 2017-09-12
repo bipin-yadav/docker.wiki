@@ -55,3 +55,6 @@ e.g.
 The complete command to solve the task is docker run -d --name cas -v /opt/docker/data/cas:/data cas
 Docker allows you to $PWD -> placeholder for the current directory.
 
+
+Step 5 - Running A Container In The Foreground
+
