@@ -15,4 +15,5 @@ A pipe passes the output from one command into the input of another while xargs 
 
 By combining the two we can take the list of all our running containers provided by docker ps and use them as the argument for docker stats. This gives us an overview of the entire machine's containers.
 e.g
-docker ps -q | xargs docker stats
+
+_docker ps -q | xargs docker stats_
